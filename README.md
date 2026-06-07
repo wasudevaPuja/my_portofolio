@@ -28,7 +28,7 @@ This is a static website, so no complex installation is required.
    Simply open `index.html` in any modern web browser.
 
 ## 📬 Contact
-- **Email**: [wasudewa223@gmail.com](mailto:wasudewa223@gmail.com) | [dewagedepujawirata@gmail.com](mailto:dewagedepujawirata@gmail.com)
+- **Email**: [wasudewa223@gmail.com](mailto:wasudewa223@gmail.com)
 - **GitHub**: [@wasudevaPuja](https://github.com/wasudevaPuja)
 
 ---
