@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Wasudewa Puja</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0ea5e9',
+                        dark: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .project-card {
+            transition: opacity 0.4s ease, transform 0.4s ease, scale 0.4s ease;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-dark text-slate-200 antialiased selection:bg-primary/20 selection:text-primary">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">My Portfolio</a>
+            
+            <div class="flex items-center gap-6">
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#home" class="hover:text-primary transition-colors">Home</a>
+                    <a href="#about" class="hover:text-primary transition-colors">About</a>
+                    <a href="#projects" class="hover:text-primary transition-colors">Projects</a>
+                    <a href="#footer" class="hover:text-primary transition-colors">Contact</a>
+                </div>
+
+                <div class="h-6 w-px bg-white/10 hidden md:block"></div>
+
+                <a href="https://github.com/wasudevaPuja" target="_blank" class="text-slate-300 hover:text-primary transition-all hover:scale-110 active:scale-95" title="GitHub Profile">
+                    <i class="fa-brands fa-github text-xl"></i>
+                </a>
+
+                <button class="md:hidden text-slate-300">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6 relative overflow-hidden">
+        <!-- Background Orbs -->
+        <div class="absolute top-1/4 -left-20 w-72 h-72 bg-primary/20 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-1/4 -right-20 w-72 h-72 bg-blue-600/20 rounded-full blur-[100px]"></div>
+
+        <div class="max-w-4xl text-center z-10">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 mb-6 text-sm font-medium tracking-wider text-primary uppercase bg-primary/10 rounded-full border border-primary/20">
+                <i class="fa-brands fa-github text-base"></i>
+                Available for New Projects
+            </span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-8 text-white leading-tight">
+                Full Stack <br>
+                <span class="text-primary">Developer</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Hi, I'm <span class="text-white font-medium">Wasudewa Puja</span>. A Full Stack Developer with 3 years of experience specializing in building end-to-end web applications, from robust API architectures to modern, interactive user interfaces.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto px-8 py-4 bg-primary text-white rounded-xl font-semibold hover:bg-primary/90 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/25 flex items-center justify-center gap-2">
+                    View My Projects <i class="fa-solid fa-arrow-right text-sm"></i>
+                </a>
+                <a href="https://github.com/wasudevaPuja" target="_blank" class="w-full sm:w-auto px-8 py-4 glass text-white rounded-xl font-semibold hover:bg-white/10 transition-all flex items-center justify-center gap-2 group">
+                    <i class="fa-brands fa-github text-xl group-hover:text-primary transition-colors"></i> Follow GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-16 text-white text-center">About My Professional Path</h2>
+            
+            <div class="grid md:grid-cols-2 gap-x-16 gap-y-12">
+                <!-- Left: Bio & Skills -->
+                <div class="space-y-12">
+                    <div class="space-y-6">
+                        <h3 class="text-xl font-semibold text-primary">Overview</h3>
+                        <p class="text-slate-400 leading-relaxed">
+                            I specialize in crafting comprehensive digital solutions, balancing high-performance backend systems with intuitive, responsive frontend experiences. My approach focuses on scalability, clean code, and delivering seamless user journeys from start to finish.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <h3 class="text-xl font-semibold text-primary italic">Technical Stack</h3>
+                        <div class="space-y-4">
+                            <div class="glass p-5 rounded-2xl">
+                                <p class="text-sm font-medium text-white mb-2">Database</p>
+                                <p class="text-slate-400 text-sm italic">MySQL, PostgreSQL</p>
+                            </div>
+                            <div class="glass p-5 rounded-2xl">
+                                <p class="text-sm font-medium text-white mb-2">Backend</p>
+                                <p class="text-slate-400 text-sm italic">PHP, Python, Node JS</p>
+                            </div>
+                            <div class="glass p-5 rounded-2xl">
+                                <p class="text-sm font-medium text-white mb-2">Frontend</p>
+                                <p class="text-slate-400 text-sm italic">Vue js, jQuery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Experience -->
+                <div class="space-y-12">
+                    <h3 class="text-xl font-semibold text-primary">Work Experience</h3>
+                    
+                    <div class="relative pl-8 border-l border-white/10 space-y-12">
+                        <!-- Experience Item -->
+                        <div class="relative">
+                            <div class="absolute -left-[37px] top-1 w-4 h-4 rounded-full bg-primary shadow-[0_0_15px_rgba(14,165,233,0.5)]"></div>
+                            <div class="space-y-2">
+                                <span class="text-xs font-bold text-slate-500 uppercase tracking-widest">2021 — Present</span>
+                                <h4 class="text-lg font-bold text-white">Freelancer, Web Developer</h4>
+                                <p class="text-slate-400 text-sm leading-relaxed">
+                                    Developed a dynamic Company Profile Website using Laravel for the robust backend and Vue.js for a reactive frontend.
+                                </p>
+                                <ul class="text-slate-500 text-sm list-disc pl-4 space-y-1">
+                                    <li>Managed technical project lifecycles from initial setup to final production deployment.</li>
+                                    <li>Built custom admin dashboards and dynamic modules for scalable content management.</li>
+                                    <li>Maintained high client satisfaction through iterative refinements and adaptive feedback management.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-32 px-6 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4 text-white font-serif md:text-4xl italic">Selected Works</h2>
+                    <p class="text-slate-400 max-w-md">A curated collection of projects demonstrating my skills in design and development.</p>
+                </div>
+                
+                <!-- Project Tabs -->
+                <div class="flex p-1.5 glass rounded-xl gap-2 overflow-x-auto max-w-full no-scrollbar">
+                    <button onclick="filterProjects('all')" class="project-tab active px-4 py-2 text-xs font-bold rounded-lg transition-all duration-300 bg-primary text-white whitespace-nowrap">
+                        All
+                    </button>
+                    <button onclick="filterProjects('trading')" class="project-tab px-4 py-2 text-xs font-bold rounded-lg transition-all duration-300 text-slate-400 hover:text-white whitespace-nowrap">
+                        Trading
+                    </button>
+                    <button onclick="filterProjects('architecture')" class="project-tab px-4 py-2 text-xs font-bold rounded-lg transition-all duration-300 text-slate-400 hover:text-white whitespace-nowrap">
+                        Architecture
+                    </button>
+                    <button onclick="filterProjects('isp')" class="project-tab px-4 py-2 text-xs font-bold rounded-lg transition-all duration-300 text-slate-400 hover:text-white whitespace-nowrap">
+                        ISP
+                    </button>
+                    <button onclick="filterProjects('invitation')" class="project-tab px-4 py-2 text-xs font-bold rounded-lg transition-all duration-300 text-slate-400 hover:text-white whitespace-nowrap">
+                        Digital Invitation
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="project-grid">
+                <!-- Project: Masia Global -->
+                <div class="project-card group relative overflow-hidden rounded-3xl glass" data-category="trading">
+
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Masia Global Asia</h3>
+                                <div class="flex gap-2 text-[10px]">
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Vue</span>
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Company Profile</span>
+                                </div>
+                            </div>
+                            <a href="https://www.masiaglobal.asia" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm text-white"></i>
+                            </a>
+                        </div>
+                        <p class="text-slate-400 text-sm">Strategic website for a global trade and business services company.</p>
+                    </div>
+                </div>
+
+                <!-- Project: Cipta Niaga -->
+                <div class="project-card group relative overflow-hidden rounded-3xl glass" data-category="trading">
+
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Cipta Niaga Solution</h3>
+                                <div class="flex gap-2 text-[10px]">
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Vue</span>
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Company Profile</span>
+                                </div>
+                            </div>
+                            <a href="http://ciptaniagasolution.com" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm text-white"></i>
+                            </a>
+                        </div>
+                        <p class="text-slate-400 text-sm">Business-to-business platform focusing on trading solutions and operational efficiency.</p>
+                    </div>
+                </div>
+                <!-- Project: Advance Trading -->
+                
+                <div class="project-card group relative overflow-hidden rounded-3xl glass" data-category="trading">
+
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Advance Trading</h3>
+                                <div class="flex gap-2 text-[10px]">
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Vue</span>
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Company Profile</span>
+                                </div>
+                            </div>
+                            <a href="https://www.advancetrade.asia" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm text-white"></i>
+                            </a>
+                        </div>
+                        <p class="text-slate-400 text-sm">Delivering bespoke trading and management advisory solutions designed to unlock growth.</p>
+                    </div>
+                </div>
+
+                <!-- Project: BSK Studio -->
+                <div class="project-card group relative overflow-hidden rounded-3xl glass" data-category="architecture">
+
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">BSK Studio Bali</h3>
+                                <div class="flex gap-2 text-[10px]">
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Vue</span>
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Creative Agency</span>
+                                </div>
+                            </div>
+                            <a href="https://bskstudiobali.com" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm text-white"></i>
+                            </a>
+                        </div>
+                        <p class="text-slate-400 text-sm">Portfolio for a premier architecture consultant and interior design studio in Bali.</p>
+                    </div>
+                </div>
+
+                <!-- Project: Hebit.id -->
+                <div class="project-card group relative overflow-hidden rounded-3xl glass" data-category="isp">
+
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Hebit.id</h3>
+                                <div class="flex gap-2 text-[10px]">
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Laravel</span>
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Digital Service</span>
+                                </div>
+                            </div>
+                            <a href="https://www.hebit.id" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm text-white"></i>
+                            </a>
+                        </div>
+                        <p class="text-slate-400 text-sm">Professional landing page for a regional Internet Service Provider (ISP) and network solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Project: Keevia.id -->
+                <div class="project-card group relative overflow-hidden rounded-3xl glass" data-category="invitation">
+
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white mb-2">Keevia.id</h3>
+                                <div class="flex gap-2 text-[10px]">
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Vue</span>
+                                    <span class="px-2 py-1 bg-white/5 rounded-full border border-white/10 italic">Digital Invitation</span>
+                                </div>
+                            </div>
+                            <a href="https://keevia.id/" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm text-white"></i>
+                            </a>
+                        </div>
+                        <p class="text-slate-400 text-sm">Specialized platform for premium digital wedding invitations and online celebrations.</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer id="footer" class="py-24 border-t border-white/5 px-6 bg-slate-900/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-12 mb-16">
+                <!-- Left: Branding/Intro -->
+                <div>
+                    <h2 class="text-2xl font-bold mb-4 text-white">Get in Touch</h2>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-xs">
+                        I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+                    </p>
+                </div>
+
+                <!-- Center: Socials/Email -->
+                <div class="md:text-center">
+                    <h3 class="text-lg font-semibold text-white mb-4">Connect</h3>
+                    <div class="flex flex-col items-start md:items-center gap-4">
+                        <div class="space-y-2 text-left md:text-center">
+                            <a href="mailto:wasudewa223@gmail.com" class="text-slate-400 hover:text-primary transition-colors flex items-center md:justify-center gap-2 text-sm">
+                                <i class="fa-solid fa-envelope text-xs"></i> wasudewa223@gmail.com
+                            </a>
+                            <a href="mailto:dewagedepujawirata@gmail.com" class="text-slate-400 hover:text-primary transition-colors flex items-center md:justify-center gap-2 text-sm">
+                                <i class="fa-solid fa-envelope text-xs"></i> dewagedepujawirata@gmail.com
+                            </a>
+                        </div>
+                        <div class="flex gap-4 pt-2">
+                            <a href="https://github.com/wasudevaPuja" target="_blank" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-all hover:scale-110 active:scale-95" title="GitHub">
+                                <i class="fa-brands fa-github text-xl text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Location -->
+                <div class="md:text-right">
+                    <h3 class="text-lg font-semibold text-white mb-4">Location</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Bali, Indonesia<br>
+                        GMT+8 Timezone
+                    </p>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-slate-500 text-sm">© 2026 Made by WASUDEWA. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Fade Input
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            const scrollAnims = document.querySelectorAll('section > div');
+            scrollAnims.forEach(el => {
+                el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+        // Project Filtering Logic
+        function filterProjects(category) {
+            const grid = document.getElementById('project-grid');
+            const cards = document.querySelectorAll('.project-card');
+            const tabs = document.querySelectorAll('.project-tab');
+
+            // Update Tabs UI
+            tabs.forEach(tab => {
+                const tabCategory = tab.getAttribute('onclick').match(/'([^']+)'/)[1];
+                const isActive = (category === tabCategory);
+                if (isActive) {
+                    tab.classList.add('bg-primary', 'text-white', 'active');
+                    tab.classList.remove('text-slate-400', 'hover:text-white');
+                } else {
+                    tab.classList.remove('bg-primary', 'text-white', 'active');
+                    tab.classList.add('text-slate-400', 'hover:text-white');
+                }
+            });
+
+            // Animate Grid
+            grid.style.opacity = '0';
+            grid.style.transform = 'translateY(10px)';
+            
+            setTimeout(() => {
+                cards.forEach(card => {
+                    const isMatch = (category === 'all' || card.getAttribute('data-category') === category);
+                    card.style.display = isMatch ? 'block' : 'none';
+                });
+                
+                grid.style.opacity = '1';
+                grid.style.transform = 'translateY(0)';
+            }, 300);
+        }
+    </script>
+</body>
+</html>
